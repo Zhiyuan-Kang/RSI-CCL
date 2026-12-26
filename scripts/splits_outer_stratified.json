@@ -1,0 +1,35 @@
+{
+  "discovery": [],
+  "gate_val": [
+    {"op": "allgather", "n": 8, "bytes": 16384,   "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 65536,   "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 8, "bytes": 16384,   "topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 65536,   "topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 8, "bytes": 16384,   "topology": "fat_tree",       "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 65536,   "topology": "fat_tree",       "pieces": 1, "scenario": "degraded"},
+
+    {"op": "allgather", "n": 8, "bytes": 262144,  "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 1048576, "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 8, "bytes": 262144,  "topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 1048576, "topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 8, "bytes": 262144,  "topology": "fat_tree",       "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 1048576, "topology": "fat_tree",       "pieces": 1, "scenario": "degraded"},
+
+    {"op": "allgather", "n": 8, "bytes": 4194304, "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 4194304, "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 8, "bytes": 4194304, "topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 4194304, "topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 8, "bytes": 4194304, "topology": "fat_tree",       "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 8, "bytes": 4194304, "topology": "fat_tree",       "pieces": 1, "scenario": "degraded"}
+  ],
+  "heldout_test": [
+    {"op": "allgather", "n": 32, "bytes": 65536,   "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 32, "bytes": 262144,  "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 32, "bytes": 4194304, "topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 32, "bytes": 16777216,"topology": "rail_optimized", "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 32, "bytes": 4194304, "topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 32, "bytes": 16777216,"topology": "leaf_spine",     "pieces": 1, "scenario": "degraded"},
+    {"op": "allgather", "n": 32, "bytes": 4194304, "topology": "fat_tree",       "pieces": 1, "scenario": "degraded"},
+    {"op": "allreduce", "n": 32, "bytes": 16777216,"topology": "fat_tree",       "pieces": 1, "scenario": "degraded"}
+  ]
+}
